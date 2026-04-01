@@ -46,8 +46,6 @@ class Employee {
 
     @Override
     public String toString(){
-        return name + " - " + salary;
+        return "name=" + name + ", salary=" + salary;
     }
-
-    
 }
